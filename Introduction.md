@@ -49,7 +49,7 @@ Feel free to explore and customize the bots. Contribute by:
 - Improving the user interface
 - Enhancing the underlying algorithms and systems
 
-For contributing guidelines, please refer to the [Contributing page](link-to-contributing).
+For contributing guidelines, please refer to the [Contributing Page](https://github.com/OMAR-EHAB777/Botova-Ai/wiki/Contributing-to-Botova%E2%80%90AI).
 
 ## Links to Important Resources
 
